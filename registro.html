@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crear cuenta | ProShop Ignacio</title>
+    <link rel="icon" type="image/x-icon" href="Imagenes Figma/favicon.ico" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="top-banner">
+      Envíos gratuitos a península en pedidos superiores a 150€
+    </div>
+
+    <!-- Navbar de Bootstrap: se pliega en un menú hamburguesa en móvil -->
+    <header class="cabecera">
+      <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+        <div class="container-xl">
+          <a class="navbar-brand" href="index.html">
+            <strong>ProShop Ignacio</strong>
+            <small>Córdoba</small>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#galeria">Galería</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#tienda">Catálogo</a></li>
+              <li class="nav-item"><a class="nav-link" href="novedades.html">Novedades <span class="badge bg-secondary">Nuevo</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#simulador">Estudio</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#contacto">Reservas</a></li>
+            </ul>
+            <div class="d-flex gap-2 align-items-center py-2 py-lg-0">
+              <a class="btn btn-outline-primary btn-sm" href="login.html">
+                <svg class="icono-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+                Entrar
+              </a>
+              <a class="btn btn-primary btn-sm btn-carrito" href="pago.html" aria-label="Ver carrito">
+                <svg class="icono-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h12L22 7H6.2"/></svg>
+                <span class="badge rounded-pill bg-secondary contador-carrito">2</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xl py-5">
+      <div class="row g-0 pagina-auth align-items-stretch shadow-sm">
+        <div class="col-lg-5 auth-imagen d-none d-lg-flex align-items-end" style="background-image:url('Imagenes Figma/trackman-4.webp')">
+          <div class="auth-imagen-texto">
+            <span class="etiqueta-seccion">Únete al club</span>
+            <h2 class="fw-bold my-3">Crea tu cuenta y llévate un 10 % en tu primera compra</h2>
+            <ul>
+              <li>Código <strong>PROSHOP10</strong> de bienvenida</li>
+              <li>Tu perfil de golfista guardado para el fitting</li>
+              <li>Invitaciones a clínicas y torneos</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-7 bg-white">
+          <div class="card auth-tarjeta border-0 p-4 p-lg-5">
+            <h1 class="fw-bold mb-1">Crear cuenta</h1>
+            <p class="text-muted mb-4">¿Ya eres socio? <a href="login.html">Inicia sesión</a></p>
+
+            <form class="form-modal row g-3" novalidate
+              data-modal-titulo="¡Bienvenido a ProShop!"
+              data-modal-texto="Tu cuenta está creada. Usa el código PROSHOP10 para tener un 10 % de descuento en tu primera compra."
+              data-modal-boton="Ir a la tienda" data-modal-enlace="novedades.html">
+              <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" required />
+                <div class="invalid-feedback">Escribe tu nombre.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="apellidos" class="form-label">Apellidos</label>
+                <input type="text" class="form-control" id="apellidos" required />
+                <div class="invalid-feedback">Escribe tus apellidos.</div>
+              </div>
+              <div class="col-12">
+                <label for="email" class="form-label">Correo electrónico</label>
+                <div class="input-group has-validation">
+                  <span class="input-group-text">@</span>
+                  <input type="email" class="form-control" id="email" placeholder="nombre@correo.com" required />
+                  <div class="invalid-feedback">Escribe un correo válido.</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label for="password" class="form-label">Contraseña</label>
+                <input type="password" class="form-control" id="password" minlength="6" required aria-describedby="ayudaPass" />
+                <div id="ayudaPass" class="form-text">Mínimo 6 caracteres.</div>
+                <div class="invalid-feedback">Mínimo 6 caracteres.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="password2" class="form-label">Repite la contraseña</label>
+                <input type="password" class="form-control" id="password2" required />
+                <div class="invalid-feedback">Las contraseñas no coinciden.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="handicap" class="form-label">Hándicap</label>
+                <input type="number" class="form-control" id="handicap" min="0" max="54" step="0.1" placeholder="Ej.: 14,2" />
+              </div>
+              <div class="col-md-6">
+                <label for="club" class="form-label">Club habitual</label>
+                <select class="form-select" id="club">
+                  <option selected>Real Club de Campo de Córdoba</option>
+                  <option>Golf La Hacienda Córdoba</option>
+                  <option>Otro club</option>
+                  <option>Todavía no juego en un club</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <div class="form-check form-switch">
+                  <input class="form-check-input" type="checkbox" role="switch" id="newsletter" checked />
+                  <label class="form-check-label" for="newsletter">Quiero recibir novedades y eventos del club</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="terminos" required />
+                  <label class="form-check-label" for="terminos">Acepto los términos y la política de privacidad</label>
+                  <div class="invalid-feedback">Debes aceptarlos para crear la cuenta.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-primary w-100" type="submit">Crear mi cuenta</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer con la rejilla de Bootstrap (row / col) -->
+    <footer class="pie">
+      <div class="container-xl">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <h2 class="h4">ProShop Ignacio</h2>
+            <p>Material de golf de alto rendimiento y fitting personalizado en el Real Club de Campo de Córdoba.</p>
+            <div class="licencia-cc">
+              <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+                <a property="dct:title" rel="cc:attributionURL" href="https://phenomenal-donut-15e8be.netlify.app/">ProShop Ignacio</a>
+                por <span property="cc:attributionName">Ignacio Mérida Fernández</span> está bajo una licencia
+                <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">
+                  CC BY-NC-SA 4.0
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt="CC" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt="BY" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt="NC" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt="SA" />
+                </a>
+              </p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h5>Tienda</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html#tienda">Catálogo</a></li>
+              <li><a href="novedades.html">Novedades</a></li>
+              <li><a href="novedad-detalle.html">Bolsa Tour Staff</a></li>
+              <li><a href="pago.html">Carrito y pago</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h5>Mi cuenta</h5>
+            <ul class="list-unstyled">
+              <li><a href="login.html">Iniciar sesión</a></li>
+              <li><a href="registro.html">Crear cuenta</a></li>
+              <li><a href="index.html#contacto">Reservar fitting</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5>Dónde estamos</h5>
+            <p class="mb-1">Real Club de Campo de Córdoba</p>
+            <p class="mb-1">Carretera de Obejo, km 9 · Córdoba</p>
+            <p class="mb-0">info@proshopignacio.es</p>
+          </div>
+        </div>
+        <div class="pie-legal d-flex flex-wrap justify-content-between gap-2 small">
+          <span>© 2026 ProShop Ignacio · Desarrollo de Aplicaciones Web (MEDAC)</span>
+          <span>Fotos de novedades: Wikimedia Commons (CC0 / CC BY-SA)</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal de Bootstrap: avisa de compras, registros, inicios de sesión... -->
+    <div class="modal fade modal-proshop" id="modalAviso" tabindex="-1" aria-labelledby="modalAvisoTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center">
+          <div class="modal-body">
+            <div class="icono-ok" aria-hidden="true">✓</div>
+            <h2 class="h3" id="modalAvisoTitulo">¡Hecho!</h2>
+            <p class="text-muted mb-0" id="modalAvisoTexto"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Cerrar</button>
+            <a class="btn btn-primary" id="modalAvisoEnlace" href="index.html">Continuar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast de Bootstrap: "añadido al carrito" -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div class="toast toast-proshop" id="toastCarrito" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">Carrito</strong>
+          <small>ahora</small>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+        </div>
+        <div class="toast-body d-flex justify-content-between align-items-center gap-3">
+          <span id="toastTexto">Producto añadido.</span>
+          <a href="pago.html" class="btn btn-secondary btn-sm">Pagar</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

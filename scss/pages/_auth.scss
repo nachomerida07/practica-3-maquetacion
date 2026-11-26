@@ -1,0 +1,70 @@
+// =========================================================
+// REGISTRO E INICIO DE SESIÓN
+// =========================================================
+
+.pagina-auth {
+    min-height: calc(100vh - 140px);
+}
+
+.auth-imagen {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    min-height: 320px;
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(160deg, rgba($verde-club, .92), rgba($verde-club, .55));
+    }
+
+    .auth-imagen-texto {
+        position: relative;
+        z-index: 1;
+        color: $blanco;
+        padding: 3rem;
+
+        h2 {
+            color: $blanco;
+            font-size: 2.4rem;
+            line-height: 1.15;
+        }
+
+        li {
+            margin-bottom: .6rem;
+            color: #d1d8d5;
+        }
+
+        li::marker {
+            color: $dorado;
+        }
+    }
+}
+
+.auth-tarjeta {
+    border: none;
+    border-top: 5px solid $dorado;
+    @include sombra-suave;
+    border-radius: 0;
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+.separador-texto {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: $texto-claro;
+    font-size: .85rem;
+
+    &::before,
+    &::after {
+        content: '';
+        flex: 1;
+        height: 1px;
+        background-color: $borde;
+    }
+}

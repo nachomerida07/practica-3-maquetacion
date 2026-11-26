@@ -1,0 +1,79 @@
+// =========================================================
+// CABECERA: banner superior + navbar de Bootstrap
+// =========================================================
+
+.top-banner {
+    background-color: $dorado;
+    color: $verde-club;
+    text-align: center;
+    padding: .5rem;
+    font-size: .85rem;
+    font-weight: 700;
+    @include mayusculas;
+}
+
+.cabecera {
+    background-color: $arena-fondo;
+    border-bottom: 2px solid $verde-club;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+
+    .navbar-brand {
+        line-height: 1;
+
+        strong {
+            display: block;
+            font-size: 1.5rem;
+            color: $verde-club;
+        }
+
+        small {
+            font-size: .75rem;
+            color: $texto-claro;
+            @include mayusculas(2px);
+        }
+    }
+
+    // Subrayado animado de los enlaces (del diseño original)
+    .nav-link {
+        position: relative;
+        font-weight: 500;
+        margin: 0 .5rem;
+
+        &::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 2px;
+            left: .5rem;
+            background-color: $verde-club;
+            transition: width .3s;
+        }
+
+        &:hover::after,
+        &.active::after {
+            width: calc(100% - 1rem);
+        }
+    }
+
+    .icono-nav {
+        width: 20px;
+        height: 20px;
+        vertical-align: -4px;
+    }
+
+    .btn-carrito {
+        position: relative;
+    }
+}
+
+// Migas de pan
+.breadcrumb {
+    font-size: .9rem;
+    margin-bottom: 0;
+
+    a {
+        text-decoration: none;
+    }
+}

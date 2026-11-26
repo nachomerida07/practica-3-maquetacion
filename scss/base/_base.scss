@@ -1,0 +1,71 @@
+// =========================================================
+// BASE: estilos generales de todas las páginas
+// =========================================================
+
+:root {
+    --verde-club: #{$verde-club};
+    --arena-fondo: #{$arena-fondo};
+    --dorado: #{$dorado};
+    --texto-oscuro: #{$texto-oscuro};
+    --texto-claro: #{$texto-claro};
+    --blanco: #{$blanco};
+    --borde: #{$borde};
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.6;
+}
+
+img,
+video,
+audio {
+    max-width: 100%;
+}
+
+// Contenedor de la página principal (antes era "main")
+.contenido {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 2rem;
+
+    > section {
+        padding: 6rem 0;
+    }
+}
+
+// Cabecera de sección reutilizable
+.cabecera-seccion {
+    margin-bottom: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    h2 {
+        @include titulo-seccion;
+        margin: 0;
+    }
+
+    p {
+        margin: 0;
+    }
+}
+
+.texto-dorado {
+    color: $dorado !important;
+}
+
+.fondo-verde {
+    background-color: $verde-club;
+    color: $blanco;
+}
+
+.etiqueta-seccion {
+    @include mayusculas(2px);
+    color: $dorado;
+    font-size: .8rem;
+    font-weight: 600;
+}

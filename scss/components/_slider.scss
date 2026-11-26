@@ -1,0 +1,120 @@
+// =========================================================
+// SLIDER CSS (Práctica 7) + carrusel de Bootstrap
+// =========================================================
+
+.galeria {
+    border-bottom: 1px solid $borde;
+}
+
+.slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    @include sombra-suave;
+    background-color: $verde-club;
+}
+
+.slider-pista {
+    display: flex;
+    width: 100%;
+    animation: deslizar 20s ease-in-out infinite;
+}
+
+.slide {
+    flex: 0 0 100%;
+    position: relative;
+    margin: 0;
+    height: 460px;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    figcaption {
+        position: absolute;
+        left: 2rem;
+        bottom: 2rem;
+        background-color: rgba($verde-club, .85);
+        color: $blanco;
+        padding: .6rem 1.2rem;
+        border-left: 4px solid $dorado;
+        font-weight: 500;
+        letter-spacing: .5px;
+    }
+}
+
+.slide-contain img {
+    object-fit: contain;
+    background-color: $blanco;
+    padding: 2rem;
+}
+
+.slider-progreso {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    width: 100%;
+    background-color: $dorado;
+    transform-origin: left;
+    animation: progreso 4s linear infinite;
+}
+
+.slider:hover .slider-pista,
+.slider:hover .slider-progreso {
+    animation-play-state: paused;
+}
+
+// --- Carrusel de Bootstrap (página de novedades y detalle) ---
+.carousel-proshop {
+    .carousel-item img {
+        height: 480px;
+        object-fit: cover;
+    }
+
+    .carousel-caption {
+        background-color: rgba($verde-club, .85);
+        border-left: 4px solid $dorado;
+        text-align: left;
+        left: 8%;
+        right: auto;
+        bottom: 2.5rem;
+        max-width: 520px;
+        padding: 1.5rem 2rem;
+
+        h2 {
+            color: $blanco;
+        }
+    }
+
+    .carousel-indicators [data-bs-target] {
+        background-color: $dorado;
+        width: 40px;
+    }
+}
+
+.galeria-detalle {
+    .carousel-item img {
+        height: 460px;
+        object-fit: cover;
+    }
+
+    .miniaturas img {
+        height: 80px;
+        width: 100%;
+        object-fit: cover;
+        cursor: pointer;
+        opacity: .6;
+        border: 2px solid transparent;
+        transition: opacity .2s, border-color .2s;
+
+        &:hover,
+        &.active {
+            opacity: 1;
+            border-color: $dorado;
+        }
+    }
+}

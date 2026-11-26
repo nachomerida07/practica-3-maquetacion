@@ -1,0 +1,58 @@
+// =========================================================
+// VARIABLES: colores de ProShop + tema de Bootstrap
+// (se cargan ANTES de Bootstrap para sobrescribir su tema)
+// =========================================================
+
+// --- Paleta de la marca ---
+$verde-club:   #143628;
+$verde-medio:  #1f4d36;
+$arena-fondo:  #f4f2ee;
+$dorado:       #b89868;
+$texto-oscuro: #1c1c1c;
+$texto-claro:  #666666;
+$blanco:       #ffffff;
+$borde:        #dcd7ce;
+
+// --- Tema de Bootstrap ---
+$primary:   $verde-club;
+$secondary: $dorado;
+$success:   #2e7d55;
+$info:      #3b7a8c;
+$warning:   #d9a441;
+$danger:    #b4432f;
+$light:     $arena-fondo;
+$dark:      $texto-oscuro;
+
+$body-bg:       $arena-fondo;
+$body-color:    $texto-oscuro;
+$link-color:    $verde-club;
+$border-color:  $borde;
+
+$font-family-sans-serif: 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+$headings-font-weight:   700;
+$headings-color:         $verde-club;
+
+// Esquinas más rectas, como el diseño original
+$border-radius:    .375rem;
+$border-radius-sm: .25rem;
+$border-radius-lg: .75rem;
+
+$btn-padding-y:        .75rem;
+$btn-padding-x:        1.75rem;
+$btn-font-weight:      600;
+$input-padding-y:      .7rem;
+$input-focus-border-color: $dorado;
+$input-btn-focus-color:    rgba($dorado, .35);
+$form-check-input-checked-bg-color: $verde-club;
+
+$navbar-light-color:       $texto-oscuro;
+$navbar-light-hover-color: $verde-club;
+$navbar-light-active-color: $verde-club;
+
+$card-border-color: $borde;
+$card-cap-bg:       $blanco;
+
+$min-contrast-ratio: 3; // el dorado lleva texto verde oscuro, no blanco
+
+$enable-shadows: false;
+$enable-negative-margins: true;

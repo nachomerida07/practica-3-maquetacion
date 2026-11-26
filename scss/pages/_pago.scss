@@ -1,0 +1,68 @@
+// =========================================================
+// PÁGINA DE PAGO (pago.html)
+// =========================================================
+
+.pasos-pago {
+    .progress {
+        height: 6px;
+    }
+
+    .paso {
+        font-size: .85rem;
+        color: $texto-claro;
+        @include mayusculas;
+
+        &.hecho {
+            color: $verde-club;
+            font-weight: 700;
+        }
+    }
+}
+
+.caja-pago {
+    background-color: $blanco;
+    border: 1px solid $borde;
+    padding: 2rem;
+
+    h4 {
+        font-size: 1.15rem;
+        border-bottom: 1px solid $borde;
+        padding-bottom: .75rem;
+        margin-bottom: 1.25rem;
+    }
+}
+
+.resumen-pedido {
+    position: sticky;
+    top: 1.5rem;
+
+    .list-group-item {
+        padding: 1rem 1.25rem;
+    }
+
+    .miniatura {
+        width: 56px;
+        height: 56px;
+        object-fit: cover;
+        border: 1px solid $borde;
+    }
+
+    .total {
+        background-color: $verde-club;
+        color: $blanco;
+        font-size: 1.15rem;
+    }
+}
+
+// Opciones de envío / pago como tarjetas seleccionables
+.opcion-pago {
+    border: 1px solid $borde;
+    padding: 1rem 1rem 1rem 2.75rem;
+    background-color: $blanco;
+    transition: border-color .2s, background-color .2s;
+
+    &:has(.form-check-input:checked) {
+        border-color: $verde-club;
+        background-color: rgba($verde-club, .04);
+    }
+}

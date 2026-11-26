@@ -1,0 +1,68 @@
+// =========================================================
+// FORMULARIOS
+// =========================================================
+
+// --- Formulario de contacto original (solo en .formulario) ---
+.formulario {
+    flex: 1.5;
+    background-color: $blanco;
+    padding: 3rem;
+    border: 1px solid $borde;
+
+    .input-fila {
+        display: flex;
+        gap: 1.5rem;
+
+        .grupo-input {
+            flex: 1;
+        }
+    }
+
+    .grupo-input {
+        margin-bottom: 1.5rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    label {
+        margin-bottom: .5rem;
+        font-weight: 500;
+        font-size: .9rem;
+        color: $texto-claro;
+        @include mayusculas;
+    }
+
+    input,
+    textarea,
+    select {
+        padding: 1rem;
+        border: none;
+        border-bottom: 2px solid $borde;
+        background-color: transparent;
+        font-family: inherit;
+        font-size: 1rem;
+        transition: border-color .3s;
+
+        &:focus {
+            outline: none;
+            border-bottom-color: $verde-club;
+        }
+    }
+}
+
+// --- Formularios de Bootstrap (registro, login, pago) ---
+.form-label {
+    font-weight: 500;
+    font-size: .85rem;
+    color: $texto-claro;
+    @include mayusculas;
+}
+
+.form-control,
+.form-select {
+    background-color: $blanco;
+}
+
+.form-check-input:checked {
+    border-color: $verde-club;
+}

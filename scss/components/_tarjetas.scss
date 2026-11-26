@@ -1,0 +1,145 @@
+// =========================================================
+// TARJETAS DE PRODUCTO (originales y de Bootstrap)
+// =========================================================
+
+// --- Tarjetas originales de la página principal ---
+.grid-productos {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.producto {
+    background-color: $blanco;
+    flex: 1;
+    min-width: 280px;
+    border: 1px solid $borde;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    @include elevar;
+
+    &:hover .img-producto {
+        transform: scale(1.06);
+    }
+}
+
+.etiqueta {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background-color: $dorado;
+    color: $verde-club;
+    padding: .3rem .8rem;
+    font-size: .75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    z-index: 2;
+
+    &:not(.oscura) {
+        animation: latido 1.8s ease-in-out infinite;
+    }
+
+    &.oscura {
+        background-color: $verde-club;
+        color: $blanco;
+    }
+}
+
+.img-producto {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-bottom: 1px solid $borde;
+    transition: transform .5s ease;
+}
+
+.producto-info {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+
+    h3 {
+        font-size: 1.1rem;
+        color: $verde-club;
+        margin-bottom: .5rem;
+    }
+
+    p {
+        font-size: .9rem;
+        color: $texto-claro;
+        flex-grow: 1;
+        margin-bottom: 1.5rem;
+    }
+}
+
+.precio-fila {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid $borde;
+    padding-top: 1rem;
+}
+
+.precio {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.enlace-simple {
+    color: $verde-club;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: .9rem;
+    display: inline-block;
+    transition: transform .3s;
+
+    &:hover {
+        transform: translateX(6px);
+    }
+}
+
+// --- Tarjetas Bootstrap de la tienda de novedades ---
+.card-producto {
+    border-radius: 0;
+    overflow: hidden;
+    @include elevar;
+
+    .card-img-top {
+        height: 230px;
+        object-fit: cover;
+        border-radius: 0;
+        transition: transform .5s ease;
+    }
+
+    &:hover .card-img-top {
+        transform: scale(1.06);
+    }
+
+    .zona-img {
+        overflow: hidden;
+        position: relative;
+    }
+
+    .badge {
+        position: absolute;
+        top: 1rem;
+        left: 1rem;
+        z-index: 2;
+        border-radius: 0;
+        @include mayusculas;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+    }
+
+    .precio-antiguo {
+        text-decoration: line-through;
+        color: $texto-claro;
+        font-size: .9rem;
+        margin-left: .4rem;
+    }
+}

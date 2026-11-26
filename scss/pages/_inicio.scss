@@ -1,0 +1,296 @@
+// =========================================================
+// PÁGINA DE INICIO (index.html)
+// =========================================================
+
+// --- Hero ---
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    padding: 4rem 0 6rem 0 !important;
+}
+
+.hero-texto {
+    flex: 1;
+
+    h2 {
+        font-size: 3.5rem;
+        line-height: 1.1;
+        color: $verde-club;
+        margin-bottom: 1.5rem;
+        font-weight: 700;
+        animation: aparecerSubiendo .8s ease-out both;
+    }
+
+    p {
+        font-size: 1.2rem;
+        color: $texto-claro;
+        margin-bottom: 2.5rem;
+        max-width: 90%;
+        animation: aparecerSubiendo .8s ease-out .2s both;
+    }
+
+    .btn-principal {
+        animation: aparecerSubiendo .8s ease-out .4s both;
+    }
+}
+
+.hero-decoracion {
+    flex: 1;
+    height: 450px;
+    position: relative;
+}
+
+.caja-acento {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid $dorado;
+    top: 20px;
+    left: -20px;
+    z-index: 0;
+    animation: flotar 6s ease-in-out infinite;
+}
+
+.img-fondo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    z-index: 1;
+    border-radius: 12px;
+    @include sombra-suave;
+    animation: entrarDerecha 1s ease-out .3s both;
+}
+
+// --- Aviso de novedades (alert de Bootstrap) ---
+.aviso-novedades {
+    border-left: 5px solid $dorado;
+    border-radius: 0;
+}
+
+// --- Multimedia ---
+.multimedia {
+    padding: 4rem 0 !important;
+    border-bottom: 1px solid $borde;
+}
+
+.multimedia-texto {
+    margin-bottom: 2.5rem;
+
+    h2 {
+        @include titulo-seccion;
+        margin-bottom: 1rem;
+    }
+
+    p {
+        color: $texto-claro;
+        max-width: 640px;
+    }
+}
+
+.multimedia-contenido {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.bloque-video,
+.bloque-audio {
+    flex: 1;
+    margin: 0;
+    background-color: $blanco;
+    border: 1px solid $borde;
+    padding: 1.5rem;
+
+    figcaption {
+        font-size: .85rem;
+        color: $texto-claro;
+        @include mayusculas;
+        font-weight: 600;
+    }
+}
+
+.bloque-video video {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+.bloque-audio audio {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.credito {
+    margin-top: .75rem;
+    font-size: .75rem;
+    color: $texto-claro;
+
+    a {
+        color: $verde-club;
+    }
+}
+
+// --- Marcas ---
+.marcas {
+    padding: 0 !important;
+}
+
+.contenedor-marcas {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid $borde;
+    border-bottom: 1px solid $borde;
+    padding: 2rem 0;
+    color: $texto-claro;
+    font-weight: 600;
+    @include mayusculas;
+}
+
+// --- Detalle destacado ---
+.producto-layout-flex {
+    display: flex;
+    background-color: $verde-club;
+    color: $blanco;
+    border: 1px solid $verde-club;
+}
+
+.columna-imagen {
+    flex: 1;
+    min-width: 300px;
+}
+
+.img-grande {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.columna-info {
+    flex: 1;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    h2 {
+        font-size: 2.8rem;
+        margin-bottom: .5rem;
+        line-height: 1.1;
+        color: $blanco;
+
+        span {
+            color: $dorado;
+            font-style: italic;
+        }
+    }
+}
+
+.categoria {
+    color: $dorado;
+    @include mayusculas(2px);
+    font-size: .8rem;
+    margin-bottom: 1rem;
+}
+
+.precio-destacado {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.descripcion-larga {
+    color: #a3b1ab;
+    margin-bottom: 2rem;
+}
+
+.lista-specs {
+    list-style: none;
+    margin-bottom: 3rem;
+    border-top: 1px solid rgba($blanco, .1);
+    padding: 2rem 0 0;
+
+    li {
+        margin-bottom: .8rem;
+        padding-left: 1.5rem;
+        position: relative;
+        color: #d1d8d5;
+
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 6px;
+            height: 6px;
+            background-color: $dorado;
+        }
+    }
+}
+
+.acciones-compra {
+    display: flex;
+    gap: 1rem;
+}
+
+// --- Simulador / fitting ---
+.simulador-seccion {
+    display: flex;
+    gap: 4rem;
+    align-items: center;
+    border-top: 1px solid $borde;
+    border-bottom: 1px solid $borde;
+    padding: 4rem 0 !important;
+}
+
+.simulador-texto {
+    flex: 1;
+
+    h2 {
+        @include titulo-seccion;
+        margin-bottom: 1.5rem;
+    }
+}
+
+.simulador-imagen {
+    flex: 1;
+    height: 350px;
+    position: relative;
+}
+
+.bloque-color {
+    position: absolute;
+    width: 60%;
+    height: 120%;
+    background-color: $dorado;
+    top: -10%;
+    right: 20px;
+}
+
+.img-simulador {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: $blanco;
+    padding: 2rem;
+    position: relative;
+    z-index: 1;
+    border-radius: 16px;
+    @include sombra-suave;
+}
+
+// --- Contacto ---
+.contacto-grid {
+    display: flex;
+    gap: 4rem;
+}
+
+.contacto-info {
+    flex: 1;
+
+    h2 {
+        @include titulo-seccion;
+        margin-bottom: 1.5rem;
+    }
+}

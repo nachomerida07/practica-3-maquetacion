@@ -1,0 +1,185 @@
+// =========================================================
+// RESPONSIVE: adaptación a tablet y móvil
+// (usa los breakpoints de Bootstrap con su mixin)
+// =========================================================
+
+@include media-breakpoint-down(lg) {
+    .hero-texto h2 {
+        font-size: 2.8rem;
+    }
+
+    .producto {
+        min-width: 45%;
+    }
+
+    .producto-layout-flex,
+    .simulador-seccion,
+    .contacto-grid {
+        flex-direction: column;
+    }
+
+    .columna-info {
+        padding: 2.5rem;
+    }
+
+    .cabecera .nav-link::after {
+        display: none;
+    }
+}
+
+@include media-breakpoint-down(md) {
+    .top-banner {
+        font-size: .7rem;
+        letter-spacing: .5px;
+    }
+
+    .contenido {
+        padding: 0 1.25rem;
+
+        > section {
+            padding: 3.5rem 0;
+        }
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 2.5rem;
+        padding: 2rem 0 3rem 0 !important;
+    }
+
+    .hero-texto h2 {
+        font-size: 2.2rem;
+    }
+
+    .hero-texto p {
+        max-width: 100%;
+    }
+
+    .hero-decoracion {
+        width: 100%;
+        height: 280px;
+    }
+
+    .caja-acento {
+        left: -10px;
+        top: 10px;
+    }
+
+    .contenedor-marcas {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .cabecera-seccion {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .5rem;
+    }
+
+    .cabecera-seccion h2,
+    .simulador-texto h2,
+    .contacto-info h2,
+    .multimedia-texto h2 {
+        font-size: 2rem;
+    }
+
+    .grid-productos,
+    .multimedia-contenido,
+    .acciones-compra {
+        flex-direction: column;
+    }
+
+    .producto {
+        min-width: 100%;
+    }
+
+    .img-producto {
+        height: 220px;
+    }
+
+    .columna-info {
+        padding: 1.75rem;
+
+        h2 {
+            font-size: 2.1rem;
+        }
+    }
+
+    .acciones-compra button {
+        width: 100%;
+    }
+
+    .simulador-imagen {
+        height: 260px;
+        width: 100%;
+    }
+
+    .formulario {
+        padding: 1.5rem;
+
+        .input-fila {
+            flex-direction: column;
+            gap: 0;
+        }
+    }
+
+    .contacto-grid {
+        gap: 2.5rem;
+    }
+
+    .slide {
+        height: 280px;
+
+        figcaption {
+            left: 1rem;
+            bottom: 1rem;
+            font-size: .85rem;
+        }
+    }
+
+    .carousel-proshop .carousel-item img {
+        height: 340px;
+    }
+
+    .carousel-proshop .carousel-caption {
+        left: 5%;
+        right: 5%;
+        bottom: 1.5rem;
+        padding: 1rem 1.25rem;
+
+        h2 {
+            font-size: 1.4rem;
+        }
+
+        p {
+            display: none;
+        }
+    }
+
+    .galeria-detalle .carousel-item img {
+        height: 320px;
+    }
+
+    .detalle-novedad .titulo-producto {
+        font-size: 1.9rem;
+    }
+}
+
+@include media-breakpoint-down(sm) {
+    .hero-texto h2 {
+        font-size: 1.85rem;
+    }
+
+    .btn-principal,
+    .btn-secundario {
+        padding: .9rem 1.5rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    .precio-fila {
+        flex-wrap: wrap;
+        gap: .5rem;
+    }
+}

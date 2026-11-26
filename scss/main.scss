@@ -1,0 +1,37 @@
+// =========================================================
+// PROSHOP IGNACIO - FICHERO PRINCIPAL DE SASS
+// Se compila en un único CSS para todas las páginas: style.css
+//   npx sass scss/main.scss style.css --style=compressed
+// =========================================================
+
+// 1. Variables y mixins (antes de Bootstrap para cambiar su tema)
+@import "abstracts/variables";
+
+// 2. Bootstrap completo con nuestro tema
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+@import "abstracts/mixins";
+
+// 3. Base
+@import "base/base";
+@import "base/animaciones";
+
+// 4. Estructura común
+@import "layout/cabecera";
+@import "layout/footer";
+
+// 5. Componentes
+@import "components/botones";
+@import "components/tarjetas";
+@import "components/formularios";
+@import "components/slider";
+@import "components/modal";
+
+// 6. Páginas
+@import "pages/inicio";
+@import "pages/novedades";
+@import "pages/auth";
+@import "pages/pago";
+
+// 7. Responsive (siempre al final)
+@import "layout/responsive";

@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Novedades · Colección Torneo 2027 | ProShop Ignacio</title>
+    <link rel="icon" type="image/x-icon" href="Imagenes Figma/favicon.ico" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="top-banner">
+      Envíos gratuitos a península en pedidos superiores a 150€
+    </div>
+
+    <!-- Navbar de Bootstrap: se pliega en un menú hamburguesa en móvil -->
+    <header class="cabecera">
+      <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+        <div class="container-xl">
+          <a class="navbar-brand" href="index.html">
+            <strong>ProShop Ignacio</strong>
+            <small>Córdoba</small>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#galeria">Galería</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#tienda">Catálogo</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="novedades.html">Novedades <span class="badge bg-secondary">Nuevo</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#simulador">Estudio</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#contacto">Reservas</a></li>
+            </ul>
+            <div class="d-flex gap-2 align-items-center py-2 py-lg-0">
+              <a class="btn btn-outline-primary btn-sm" href="login.html">
+                <svg class="icono-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+                Entrar
+              </a>
+              <a class="btn btn-primary btn-sm btn-carrito" href="pago.html" aria-label="Ver carrito">
+                <svg class="icono-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h12L22 7H6.2"/></svg>
+                <span class="badge rounded-pill bg-secondary contador-carrito">2</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Carrusel de Bootstrap con la campaña -->
+      <section id="carruselNovedades" class="carousel slide carousel-fade carousel-proshop" data-bs-ride="carousel" aria-label="Campaña de novedades">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carruselNovedades" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+          <button type="button" data-bs-target="#carruselNovedades" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+          <button type="button" data-bs-target="#carruselNovedades" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="5000">
+            <img src="img/novedades/bola-tee.jpg" class="d-block w-100" alt="Bola de golf sobre un tee en el césped" />
+            <div class="carousel-caption">
+              <span class="etiqueta-seccion">Nueva temporada</span>
+              <h2 class="display-6 fw-bold">Colección Torneo 2027</h2>
+              <p class="mb-3">El material que llevaremos en los torneos del club, ya en la tienda.</p>
+              <a href="#tienda-novedades" class="btn btn-secondary">Ver la colección</a>
+            </div>
+          </div>
+          <div class="carousel-item" data-bs-interval="5000">
+            <img src="img/novedades/bolsa-green.jpg" class="d-block w-100" alt="Bolsa de golf junto al green" />
+            <div class="carousel-caption">
+              <span class="etiqueta-seccion">Producto estrella</span>
+              <h2 class="display-6 fw-bold">Bolsa Tour Staff</h2>
+              <p class="mb-3">Edición ProShop bordada, con 6 divisores y soporte para el Trackman.</p>
+              <a href="novedad-detalle.html" class="btn btn-secondary">Ver detalles</a>
+            </div>
+          </div>
+          <div class="carousel-item" data-bs-interval="5000">
+            <img src="img/novedades/green.jpg" class="d-block w-100" alt="Vista aérea de un green con bunker" />
+            <div class="carousel-caption">
+              <span class="etiqueta-seccion">Evento · 14 de diciembre</span>
+              <h2 class="display-6 fw-bold">Clínica de putting</h2>
+              <p class="mb-3">Dos horas con nuestro Pro en el green del Real Club. Plazas limitadas.</p>
+              <a href="#tienda-novedades" class="btn btn-secondary">Reservar plaza</a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselNovedades" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselNovedades" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </section>
+
+      <div class="container-xl">
+        <!-- Ventajas con la rejilla de Bootstrap -->
+        <section class="ventajas row g-4 py-5 border-bottom">
+          <div class="col-6 col-lg-3"><div class="ventaja"><strong>Envío gratis</strong><span>En pedidos de más de 150 €</span></div></div>
+          <div class="col-6 col-lg-3"><div class="ventaja"><strong>Fitting incluido</strong><span>Con cualquier palo de la colección</span></div></div>
+          <div class="col-6 col-lg-3"><div class="ventaja"><strong>30 días</strong><span>Para cambios y devoluciones</span></div></div>
+          <div class="col-6 col-lg-3"><div class="ventaja"><strong>−10 % de bienvenida</strong><span>Código <code>PROSHOP10</code></span></div></div>
+        </section>
+
+        <!-- Tienda de nuevos productos -->
+        <section id="tienda-novedades" class="py-5">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Novedades</li>
+            </ol>
+          </nav>
+
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 my-4">
+            <div>
+              <span class="etiqueta-seccion">Tienda</span>
+              <h1 class="display-6 fw-bold mb-0">Novedades de la temporada</h1>
+            </div>
+            <ul class="nav nav-pills filtros-novedades">
+              <li class="nav-item"><a class="nav-link active" href="#" data-filtro="todos">Todo</a></li>
+              <li class="nav-item"><a class="nav-link" href="#" data-filtro="equipo">Equipamiento</a></li>
+              <li class="nav-item"><a class="nav-link" href="#" data-filtro="bolas">Bolas y tees</a></li>
+              <li class="nav-item"><a class="nav-link" href="#" data-filtro="calzado">Calzado</a></li>
+              <li class="nav-item"><a class="nav-link" href="#" data-filtro="eventos">Eventos</a></li>
+            </ul>
+          </div>
+
+          <!-- Rejilla de cards: 1 columna en móvil, 2 en tablet, 3 en escritorio -->
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col item-novedad" data-categoria="equipo">
+              <article class="card h-100 card-producto">
+                <div class="zona-img">
+                  <span class="badge bg-secondary">Estrella</span>
+                  <img src="img/novedades/bolsa-green.jpg" class="card-img-top" alt="Bolsa Tour Staff ProShop" />
+                </div>
+                <div class="card-body">
+                  <small class="text-muted text-uppercase">Bolsas</small>
+                  <h2 class="card-title h5">Bolsa Tour Staff ProShop Edition</h2>
+                  <p class="card-text text-muted">Bolsa de torneo con 6 divisores, bordado del club y funda para la lluvia.</p>
+                </div>
+                <div class="card-footer bg-white d-flex justify-content-between align-items-center">
+                  <span class="precio">349,00 €</span>
+                  <div class="d-flex gap-2">
+                    <a href="novedad-detalle.html" class="btn btn-outline-primary btn-sm">Detalles</a>
+                    <button class="btn btn-primary btn-sm btn-anadir" data-producto="Bolsa Tour Staff ProShop Edition">Añadir</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col item-novedad" data-categoria="bolas">
+              <article class="card h-100 card-producto">
+                <div class="zona-img">
+                  <span class="badge bg-primary">Nuevo</span>
+                  <img src="img/novedades/bola-tee.jpg" class="card-img-top" alt="Bola Pro V1x 2027" />
+                </div>
+                <div class="card-body">
+                  <small class="text-muted text-uppercase">Bolas</small>
+                  <h2 class="card-title h5">Titleist Pro V1x 2027 · 12 bolas</h2>
+                  <p class="card-text text-muted">Más vuelo y más efecto en el green. Personalizables con tus iniciales.</p>
+                </div>
+                <div class="card-footer bg-white d-flex justify-content-between align-items-center">
+                  <span class="precio">59,90 €</span>
+                  <button class="btn btn-primary btn-sm btn-anadir" data-producto="Titleist Pro V1x 2027">Añadir</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col item-novedad" data-categoria="equipo">
+              <article class="card h-100 card-producto">
+                <div class="zona-img">
+                  <span class="badge bg-danger">−15 %</span>
+                  <img src="img/novedades/guante-bolas.jpg" class="card-img-top" alt="Guante de golf con bola y putter" />
+                </div>
+                <div class="card-body">
+                  <small class="text-muted text-uppercase">Packs</small>
+                  <h2 class="card-title h5">Pack Green: guante + 3 bolas</h2>
+                  <p class="card-text text-muted">Guante de piel cabretta y tres bolas de prueba para empezar la temporada.</p>
+                </div>
+                <div class="card-footer bg-white d-flex justify-content-between align-items-center">
+                  <span><span class="precio">33,90 €</span><span class="precio-antiguo">39,90 €</span></span>
+                  <button class="btn btn-primary btn-sm btn-anadir" data-producto="Pack Green">Añadir</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col item-novedad" data-categoria="calzado">
+              <article class="card h-100 card-producto">
+                <div class="zona-img">
+                  <span class="badge bg-primary">Nuevo</span>
+                  <img src="img/novedades/zapatos.jpg" class="card-img-top" alt="Zapatos de golf ECCO verdes" />
+                </div>
+                <div class="card-body">
+                  <small class="text-muted text-uppercase">Calzado</small>
+                  <h2 class="card-title h5">Zapatos ECCO · Verde club</h2>
+                  <p class="card-text text-muted">Clavos intercambiables y piel impermeable. En el color de la casa.</p>
+                </div>
+                <div class="card-footer bg-white d-flex justify-content-between align-items-center">
+                  <span class="precio">189,00 €</span>
+                  <button class="btn btn-primary btn-sm btn-anadir" data-producto="Zapatos ECCO">Añadir</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col item-novedad" data-categoria="bolas">
+              <article class="card h-100 card-producto">
+                <div class="zona-img">
+                  <img src="img/novedades/tees.jpg" class="card-img-top" alt="Tees de colores" />
+                </div>
+                <div class="card-body">
+                  <small class="text-muted text-uppercase">Tees</small>
+                  <h2 class="card-title h5">Tees de altura fija · 40 uds.</h2>
+                  <p class="card-text text-muted">Cinco alturas por color: siempre la misma salida con el driver.</p>
+                </div>
+                <div class="card-footer bg-white d-flex justify-content-between align-items-center">
+                  <span class="precio">7,50 €</span>
+                  <button class="btn btn-primary btn-sm btn-anadir" data-producto="Tees de altura fija">Añadir</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col item-novedad" data-categoria="eventos">
+              <article class="card h-100 card-producto">
+                <div class="zona-img">
+                  <span class="badge bg-warning text-dark">12 plazas</span>
+                  <img src="img/novedades/green.jpg" class="card-img-top" alt="Green del club" />
+                </div>
+                <div class="card-body">
+                  <small class="text-muted text-uppercase">Evento · 14 dic.</small>
+                  <h2 class="card-title h5">Clínica de putting con el Pro</h2>
+                  <p class="card-text text-muted">Lectura de greens, ritmo y análisis con cámara. Incluye bebida en la casa club.</p>
+                  <div class="progress" role="progressbar" aria-label="Plazas ocupadas" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar bg-secondary" style="width: 60%"></div>
+                  </div>
+                  <small class="text-muted">18 de 30 plazas reservadas</small>
+                </div>
+                <div class="card-footer bg-white d-flex justify-content-between align-items-center">
+                  <span class="precio">45,00 €</span>
+                  <button class="btn btn-primary btn-sm btn-anadir" data-producto="Clínica de putting">Reservar</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Acordeón de Bootstrap con preguntas frecuentes -->
+        <section class="py-5 border-top">
+          <div class="row g-5">
+            <div class="col-lg-4">
+              <span class="etiqueta-seccion">Dudas</span>
+              <h2 class="fw-bold">Sobre la nueva colección</h2>
+              <p class="text-muted">Si no encuentras tu respuesta, escríbenos desde la sección de reservas.</p>
+            </div>
+            <div class="col-lg-8">
+              <div class="accordion" id="faqNovedades">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">¿Cuándo llegan los pedidos?</button>
+                  </h3>
+                  <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqNovedades">
+                    <div class="accordion-body">En 24-48 h en península. Si recoges en el club, el mismo día.</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">¿Puedo personalizar la bolsa y las bolas?</button>
+                  </h3>
+                  <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqNovedades">
+                    <div class="accordion-body">Sí. La bolsa admite bordado de nombre y las bolas, hasta 3 iniciales. Se elige en la página de detalle.</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">¿Qué pasa si no puedo ir a la clínica?</button>
+                  </h3>
+                  <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqNovedades">
+                    <div class="accordion-body">Puedes cambiar la fecha hasta 48 h antes o pedir que te devolvamos el dinero.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer con la rejilla de Bootstrap (row / col) -->
+    <footer class="pie">
+      <div class="container-xl">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <h2 class="h4">ProShop Ignacio</h2>
+            <p>Material de golf de alto rendimiento y fitting personalizado en el Real Club de Campo de Córdoba.</p>
+            <div class="licencia-cc">
+              <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+                <a property="dct:title" rel="cc:attributionURL" href="https://phenomenal-donut-15e8be.netlify.app/">ProShop Ignacio</a>
+                por <span property="cc:attributionName">Ignacio Mérida Fernández</span> está bajo una licencia
+                <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">
+                  CC BY-NC-SA 4.0
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt="CC" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt="BY" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt="NC" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt="SA" />
+                </a>
+              </p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h5>Tienda</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html#tienda">Catálogo</a></li>
+              <li><a href="novedades.html">Novedades</a></li>
+              <li><a href="novedad-detalle.html">Bolsa Tour Staff</a></li>
+              <li><a href="pago.html">Carrito y pago</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h5>Mi cuenta</h5>
+            <ul class="list-unstyled">
+              <li><a href="login.html">Iniciar sesión</a></li>
+              <li><a href="registro.html">Crear cuenta</a></li>
+              <li><a href="index.html#contacto">Reservar fitting</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5>Dónde estamos</h5>
+            <p class="mb-1">Real Club de Campo de Córdoba</p>
+            <p class="mb-1">Carretera de Obejo, km 9 · Córdoba</p>
+            <p class="mb-0">info@proshopignacio.es</p>
+          </div>
+        </div>
+        <div class="pie-legal d-flex flex-wrap justify-content-between gap-2 small">
+          <span>© 2026 ProShop Ignacio · Desarrollo de Aplicaciones Web (MEDAC)</span>
+          <span>Fotos de novedades: Wikimedia Commons (CC0 / CC BY-SA)</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal de Bootstrap: avisa de compras, registros, inicios de sesión... -->
+    <div class="modal fade modal-proshop" id="modalAviso" tabindex="-1" aria-labelledby="modalAvisoTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center">
+          <div class="modal-body">
+            <div class="icono-ok" aria-hidden="true">✓</div>
+            <h2 class="h3" id="modalAvisoTitulo">¡Hecho!</h2>
+            <p class="text-muted mb-0" id="modalAvisoTexto"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Cerrar</button>
+            <a class="btn btn-primary" id="modalAvisoEnlace" href="index.html">Continuar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast de Bootstrap: "añadido al carrito" -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div class="toast toast-proshop" id="toastCarrito" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">Carrito</strong>
+          <small>ahora</small>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+        </div>
+        <div class="toast-body d-flex justify-content-between align-items-center gap-3">
+          <span id="toastTexto">Producto añadido.</span>
+          <a href="pago.html" class="btn btn-secondary btn-sm">Pagar</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

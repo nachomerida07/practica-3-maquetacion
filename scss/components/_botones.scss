@@ -1,0 +1,90 @@
+// =========================================================
+// BOTONES: los originales + ajustes de los de Bootstrap
+// =========================================================
+
+.btn-principal {
+    background-color: $verde-club;
+    color: $blanco;
+    padding: 1rem 2.5rem;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    transition: background-color .3s, transform .2s;
+
+    &:hover {
+        color: $blanco;
+        background-color: $verde-medio;
+    }
+
+    // Destello de luz (Práctica 7)
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -75%;
+        width: 50%;
+        height: 100%;
+        background: linear-gradient(120deg, transparent, rgba($blanco, .35), transparent);
+        transform: skewX(-20deg);
+    }
+
+    &:hover::after {
+        animation: destello .7s ease;
+    }
+
+    &:active {
+        transform: scale(.97);
+    }
+}
+
+.btn-secundario {
+    background-color: transparent;
+    color: $blanco;
+    padding: 1rem 2.5rem;
+    border: 1px solid $blanco;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ancho-completo {
+    width: 100%;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+// Mismo destello para los botones primarios de Bootstrap
+.btn-primary,
+.btn-secondary {
+    position: relative;
+    overflow: hidden;
+
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -75%;
+        width: 50%;
+        height: 100%;
+        background: linear-gradient(120deg, transparent, rgba($blanco, .3), transparent);
+        transform: skewX(-20deg);
+    }
+
+    &:hover::after {
+        animation: destello .7s ease;
+    }
+}
+
+.btn-secondary {
+    color: $verde-club;
+
+    &:hover,
+    &:focus {
+        color: $verde-club;
+    }
+}

@@ -1,0 +1,30 @@
+// =========================================================
+// MIXINS reutilizables
+// =========================================================
+
+// Sombra suave de las tarjetas e imágenes
+@mixin sombra-suave {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+}
+
+// Título de sección en verde club
+@mixin titulo-seccion($tam: 2.5rem) {
+    font-size: $tam;
+    color: $verde-club;
+    font-weight: 700;
+}
+
+// Texto pequeño en mayúsculas (etiquetas, categorías)
+@mixin mayusculas($espaciado: 1px) {
+    text-transform: uppercase;
+    letter-spacing: $espaciado;
+}
+
+// Efecto "sube al pasar el ratón"
+@mixin elevar($y: -8px) {
+    transition: transform .3s ease, box-shadow .3s ease;
+    &:hover {
+        transform: translateY($y);
+        box-shadow: 0 16px 30px rgba($verde-club, .15);
+    }
+}

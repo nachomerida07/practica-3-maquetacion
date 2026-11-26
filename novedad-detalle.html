@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bolsa Tour Staff ProShop Edition | ProShop Ignacio</title>
+    <link rel="icon" type="image/x-icon" href="Imagenes Figma/favicon.ico" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="top-banner">
+      Envíos gratuitos a península en pedidos superiores a 150€
+    </div>
+
+    <!-- Navbar de Bootstrap: se pliega en un menú hamburguesa en móvil -->
+    <header class="cabecera">
+      <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+        <div class="container-xl">
+          <a class="navbar-brand" href="index.html">
+            <strong>ProShop Ignacio</strong>
+            <small>Córdoba</small>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#galeria">Galería</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#tienda">Catálogo</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="novedades.html">Novedades <span class="badge bg-secondary">Nuevo</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#simulador">Estudio</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#contacto">Reservas</a></li>
+            </ul>
+            <div class="d-flex gap-2 align-items-center py-2 py-lg-0">
+              <a class="btn btn-outline-primary btn-sm" href="login.html">
+                <svg class="icono-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+                Entrar
+              </a>
+              <a class="btn btn-primary btn-sm btn-carrito" href="pago.html" aria-label="Ver carrito">
+                <svg class="icono-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h12L22 7H6.2"/></svg>
+                <span class="badge rounded-pill bg-secondary contador-carrito">2</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xl py-4 detalle-novedad">
+      <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item"><a href="novedades.html">Novedades</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Bolsa Tour Staff</li>
+        </ol>
+      </nav>
+
+      <div class="row g-5">
+        <!-- Galería: carrusel de Bootstrap + miniaturas -->
+        <div class="col-lg-7 galeria-detalle">
+          <div id="carruselDetalle" class="carousel slide" aria-label="Fotos de la bolsa">
+            <div class="carousel-inner border">
+              <div class="carousel-item active"><img src="img/novedades/bolsa-green.jpg" class="d-block w-100" alt="Bolsa Tour Staff junto al green" /></div>
+              <div class="carousel-item"><img src="img/novedades/bolsa-tour.jpg" class="d-block w-100" alt="Bolsa Tour Staff en el campo con toalla" /></div>
+              <div class="carousel-item"><img src="img/novedades/guante-bolas.jpg" class="d-block w-100" alt="Accesorios incluidos: guante y bola" /></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselDetalle" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselDetalle" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+          <div class="row g-2 mt-1 miniaturas">
+            <div class="col-3"><img src="img/novedades/bolsa-green.jpg" class="active" alt="Miniatura 1" data-bs-target="#carruselDetalle" data-bs-slide-to="0" /></div>
+            <div class="col-3"><img src="img/novedades/bolsa-tour.jpg" alt="Miniatura 2" data-bs-target="#carruselDetalle" data-bs-slide-to="1" /></div>
+            <div class="col-3"><img src="img/novedades/guante-bolas.jpg" alt="Miniatura 3" data-bs-target="#carruselDetalle" data-bs-slide-to="2" /></div>
+          </div>
+        </div>
+
+        <!-- Información y compra -->
+        <div class="col-lg-5">
+          <span class="badge bg-secondary mb-2">Colección Torneo 2027</span>
+          <h1 class="titulo-producto fw-bold">Bolsa Tour Staff <span class="texto-dorado fst-italic">ProShop Edition</span></h1>
+          <p class="mb-2"><span class="estrellas">★★★★★</span> <a href="#opiniones" class="text-muted small">4,8 · 31 opiniones</a></p>
+          <p class="precio-grande mb-1">349,00 €</p>
+          <p class="small text-success fw-semibold mb-4">✓ En stock · envío gratis en 24-48 h</p>
+
+          <p class="text-muted">La bolsa que usa el equipo del club en los torneos. Seis divisores acolchados,
+            bolsillo térmico para la bebida y soporte para colocar el Trackman en la bolsa.</p>
+
+          <!-- Selector de color con btn-check de Bootstrap -->
+          <p class="form-label mt-4 mb-2">Color</p>
+          <div class="d-flex flex-wrap gap-2 mb-3" role="group" aria-label="Elige color">
+            <input type="radio" class="btn-check" name="color" id="colorVerde" checked />
+            <label class="btn btn-outline-primary btn-sm" for="colorVerde"><span class="muestra-color" style="background:#143628"></span>Verde club</label>
+            <input type="radio" class="btn-check" name="color" id="colorBlanco" />
+            <label class="btn btn-outline-primary btn-sm" for="colorBlanco"><span class="muestra-color" style="background:#ffffff"></span>Blanco</label>
+            <input type="radio" class="btn-check" name="color" id="colorNegro" />
+            <label class="btn btn-outline-primary btn-sm" for="colorNegro"><span class="muestra-color" style="background:#1c1c1c"></span>Negro</label>
+          </div>
+
+          <div class="row g-3 align-items-end mb-4">
+            <div class="col-sm-7">
+              <label for="bordado" class="form-label">Bordado (opcional)</label>
+              <input type="text" class="form-control" id="bordado" maxlength="14" placeholder="Tu nombre" />
+            </div>
+            <div class="col-sm-5">
+              <label for="cantidad" class="form-label">Cantidad</label>
+              <div class="input-group input-cantidad">
+                <button class="btn btn-outline-primary px-3" type="button" data-cantidad="-1" aria-label="Quitar uno">−</button>
+                <input type="text" class="form-control text-center" id="cantidad" value="1" readonly />
+                <button class="btn btn-outline-primary px-3" type="button" data-cantidad="1" aria-label="Añadir uno">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-grid gap-2 d-sm-flex">
+            <button class="btn btn-primary flex-fill btn-anadir" data-producto="Bolsa Tour Staff ProShop Edition" data-usa-cantidad="1">Añadir al carrito</button>
+            <a href="pago.html" class="btn btn-secondary flex-fill">Comprar ahora</a>
+          </div>
+
+          <ul class="list-group list-group-flush mt-4 small">
+            <li class="list-group-item bg-transparent px-0">🚚 Envío gratuito a península</li>
+            <li class="list-group-item bg-transparent px-0">⛳ Recógela en el Real Club de Campo de Córdoba</li>
+            <li class="list-group-item bg-transparent px-0">↺ 30 días para cambios</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Pestañas de Bootstrap: descripción, especificaciones y opiniones -->
+      <section class="mt-5">
+        <ul class="nav nav-tabs" id="pestanasProducto" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="tab-desc" data-bs-toggle="tab" data-bs-target="#panel-desc" type="button" role="tab" aria-controls="panel-desc" aria-selected="true">Descripción</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-specs" data-bs-toggle="tab" data-bs-target="#panel-specs" type="button" role="tab" aria-controls="panel-specs" aria-selected="false">Especificaciones</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-opiniones" data-bs-toggle="tab" data-bs-target="#panel-opiniones" type="button" role="tab" aria-controls="panel-opiniones" aria-selected="false">Opiniones (31)</button>
+          </li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="panel-desc" role="tabpanel" aria-labelledby="tab-desc" tabindex="0">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <h2 class="h5">Pensada para el día de torneo</h2>
+                <p class="text-muted mb-0">Lleva los 14 palos sin que choquen, la ropa de lluvia y la comida para 18 hoyos.
+                  El asa doble reparte el peso y la base reforzada aguanta el carro eléctrico.</p>
+              </div>
+              <div class="col-md-6">
+                <h2 class="h5">Incluye</h2>
+                <ul class="text-muted mb-0">
+                  <li>Funda impermeable con el logo de ProShop</li>
+                  <li>Toalla de microfibra verde club</li>
+                  <li>Revisión gratuita de tu bolsa en el estudio de fitting</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="panel-specs" role="tabpanel" aria-labelledby="tab-specs" tabindex="0">
+            <table class="table table-striped mb-0">
+              <tbody>
+                <tr><th scope="row">Divisores</th><td>6, acolchados</td></tr>
+                <tr><th scope="row">Bolsillos</th><td>9 (1 térmico, 1 de valores con forro)</td></tr>
+                <tr><th scope="row">Peso</th><td>3,2 kg</td></tr>
+                <tr><th scope="row">Material</th><td>Nailon 1680D y piel sintética</td></tr>
+                <tr><th scope="row">Uso</th><td>Carro y a mano (asa doble)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tab-pane fade" id="panel-opiniones" role="tabpanel" aria-labelledby="tab-opiniones" tabindex="0">
+            <div class="row g-4" id="opiniones">
+              <div class="col-md-4">
+                <p class="display-5 fw-bold text-primary mb-0">4,8</p>
+                <p class="estrellas mb-3">★★★★★</p>
+                <div class="d-flex align-items-center gap-2 small"><span>5★</span><div class="progress flex-fill"><div class="progress-bar bg-secondary" style="width:84%"></div></div></div>
+                <div class="d-flex align-items-center gap-2 small"><span>4★</span><div class="progress flex-fill"><div class="progress-bar bg-secondary" style="width:13%"></div></div></div>
+                <div class="d-flex align-items-center gap-2 small"><span>3★</span><div class="progress flex-fill"><div class="progress-bar bg-secondary" style="width:3%"></div></div></div>
+              </div>
+              <div class="col-md-8">
+                <div class="border-bottom pb-3 mb-3">
+                  <p class="mb-1"><strong>Carmen R.</strong> <span class="estrellas small">★★★★★</span></p>
+                  <p class="text-muted mb-0">Muy cómoda en el carro y el bolsillo térmico funciona de verdad en verano.</p>
+                </div>
+                <div>
+                  <p class="mb-1"><strong>Javier L.</strong> <span class="estrellas small">★★★★☆</span></p>
+                  <p class="text-muted mb-0">Gran calidad. El bordado tardó dos días más, pero quedó perfecto.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Relacionados -->
+      <section class="py-5">
+        <h2 class="fw-bold mb-4">Completa tu bolsa</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          <div class="col"><article class="card h-100 card-producto"><div class="zona-img"><img src="img/novedades/bola-tee.jpg" class="card-img-top" alt="Bolas Pro V1x" /></div><div class="card-body"><h3 class="card-title h6">Titleist Pro V1x 2027</h3><span class="precio">59,90 €</span></div></article></div>
+          <div class="col"><article class="card h-100 card-producto"><div class="zona-img"><img src="img/novedades/zapatos.jpg" class="card-img-top" alt="Zapatos ECCO" /></div><div class="card-body"><h3 class="card-title h6">Zapatos ECCO · Verde club</h3><span class="precio">189,00 €</span></div></article></div>
+          <div class="col"><article class="card h-100 card-producto"><div class="zona-img"><img src="img/novedades/tees.jpg" class="card-img-top" alt="Tees" /></div><div class="card-body"><h3 class="card-title h6">Tees de altura fija</h3><span class="precio">7,50 €</span></div></article></div>
+          <div class="col"><article class="card h-100 card-producto"><div class="zona-img"><img src="Imagenes Figma/grips.webp" class="card-img-top" alt="Grips Golf Pride" /></div><div class="card-body"><h3 class="card-title h6">Grip Golf Pride Tour Velvet</h3><span class="precio">15,00 €</span></div></article></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer con la rejilla de Bootstrap (row / col) -->
+    <footer class="pie">
+      <div class="container-xl">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <h2 class="h4">ProShop Ignacio</h2>
+            <p>Material de golf de alto rendimiento y fitting personalizado en el Real Club de Campo de Córdoba.</p>
+            <div class="licencia-cc">
+              <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+                <a property="dct:title" rel="cc:attributionURL" href="https://phenomenal-donut-15e8be.netlify.app/">ProShop Ignacio</a>
+                por <span property="cc:attributionName">Ignacio Mérida Fernández</span> está bajo una licencia
+                <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">
+                  CC BY-NC-SA 4.0
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt="CC" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt="BY" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt="NC" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt="SA" />
+                </a>
+              </p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h5>Tienda</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html#tienda">Catálogo</a></li>
+              <li><a href="novedades.html">Novedades</a></li>
+              <li><a href="novedad-detalle.html">Bolsa Tour Staff</a></li>
+              <li><a href="pago.html">Carrito y pago</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h5>Mi cuenta</h5>
+            <ul class="list-unstyled">
+              <li><a href="login.html">Iniciar sesión</a></li>
+              <li><a href="registro.html">Crear cuenta</a></li>
+              <li><a href="index.html#contacto">Reservar fitting</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5>Dónde estamos</h5>
+            <p class="mb-1">Real Club de Campo de Córdoba</p>
+            <p class="mb-1">Carretera de Obejo, km 9 · Córdoba</p>
+            <p class="mb-0">info@proshopignacio.es</p>
+          </div>
+        </div>
+        <div class="pie-legal d-flex flex-wrap justify-content-between gap-2 small">
+          <span>© 2026 ProShop Ignacio · Desarrollo de Aplicaciones Web (MEDAC)</span>
+          <span>Fotos de novedades: Wikimedia Commons (CC0 / CC BY-SA)</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal de Bootstrap: avisa de compras, registros, inicios de sesión... -->
+    <div class="modal fade modal-proshop" id="modalAviso" tabindex="-1" aria-labelledby="modalAvisoTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center">
+          <div class="modal-body">
+            <div class="icono-ok" aria-hidden="true">✓</div>
+            <h2 class="h3" id="modalAvisoTitulo">¡Hecho!</h2>
+            <p class="text-muted mb-0" id="modalAvisoTexto"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Cerrar</button>
+            <a class="btn btn-primary" id="modalAvisoEnlace" href="index.html">Continuar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast de Bootstrap: "añadido al carrito" -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div class="toast toast-proshop" id="toastCarrito" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">Carrito</strong>
+          <small>ahora</small>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+        </div>
+        <div class="toast-body d-flex justify-content-between align-items-center gap-3">
+          <span id="toastTexto">Producto añadido.</span>
+          <a href="pago.html" class="btn btn-secondary btn-sm">Pagar</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

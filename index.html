@@ -18,21 +18,42 @@
       Envíos gratuitos a península en pedidos superiores a 150€
     </div>
 
+    <!-- Navbar de Bootstrap: se pliega en un menú hamburguesa en móvil -->
     <header class="cabecera">
-      <div class="logo">
-        <h1>ProShop Ignacio</h1>
-        <span>Córdoba</span>
-      </div>
-      <nav>
-        <a href="#inicio">Inicio</a>
-        <a href="#galeria">Galería</a>
-        <a href="#tienda">Catálogo</a>
-        <a href="#simulador">Estudio</a>
-        <a href="#contacto">Reservas</a>
+      <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+        <div class="container-xl">
+          <a class="navbar-brand" href="index.html">
+            <strong>ProShop Ignacio</strong>
+            <small>Córdoba</small>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#galeria">Galería</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#tienda">Catálogo</a></li>
+              <li class="nav-item"><a class="nav-link" href="novedades.html">Novedades <span class="badge bg-secondary">Nuevo</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#simulador">Estudio</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html#contacto">Reservas</a></li>
+            </ul>
+            <div class="d-flex gap-2 align-items-center py-2 py-lg-0">
+              <a class="btn btn-outline-primary btn-sm" href="login.html">
+                <svg class="icono-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+                Entrar
+              </a>
+              <a class="btn btn-primary btn-sm btn-carrito" href="pago.html" aria-label="Ver carrito">
+                <svg class="icono-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h12L22 7H6.2"/></svg>
+                <span class="badge rounded-pill bg-secondary contador-carrito">2</span>
+              </a>
+            </div>
+          </div>
+        </div>
       </nav>
     </header>
 
-    <main>
+    <main class="contenido">
       <section id="inicio" class="hero">
         <div class="hero-texto">
           <h2>Baja tu hándicap con material ajustado a tus métricas</h2>
@@ -51,6 +72,14 @@
           <div class="caja-acento"></div>
         </div>
       </section>
+
+      <!-- Alert de Bootstrap: anuncia la nueva colección -->
+      <div class="alert alert-light alert-dismissible fade show aviso-novedades shadow-sm d-flex flex-wrap align-items-center gap-3" role="alert">
+        <span class="badge bg-primary">Nuevo</span>
+        <span><strong>Colección Torneo 2027</strong> ya disponible: bolsas, bolas y calzado para la nueva temporada.</span>
+        <a href="novedades.html" class="btn btn-secondary btn-sm ms-lg-auto">Ver novedades</a>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+      </div>
 
       <!-- ===== Práctica 7: Slider de imágenes con animaciones CSS ===== -->
       <section id="galeria" class="galeria">
@@ -234,7 +263,7 @@
               <li>Funda de cuero premium incluida</li>
             </ul>
             <div class="acciones-compra">
-              <button class="btn-principal">Añadir al carrito</button>
+              <button class="btn-principal btn-anadir" data-producto="Driver Titleist TSi3 Custom">Añadir al carrito</button>
               <button class="btn-secundario">Consultar stock</button>
             </div>
           </div>
@@ -270,7 +299,10 @@
               o consultar dudas sobre tu pedido.
             </p>
           </div>
-          <form action="#" method="post" class="formulario">
+          <form action="#" method="post" class="formulario form-modal" novalidate
+            data-modal-titulo="¡Consulta enviada!"
+            data-modal-texto="Gracias por escribirnos. Te responderemos en menos de 24 horas para organizar tu sesión."
+            data-modal-boton="Ver novedades" data-modal-enlace="novedades.html">
             <div class="input-fila">
               <div class="grupo-input">
                 <label for="nombre">Tu nombre</label>
@@ -306,24 +338,91 @@
       </section>
     </main>
 
-    <footer>
-      <div class="footer-contenido">
-        <h2>ProShop Ignacio</h2>
-        <p>Práctica 7 Animaciones</p>
-        <div class="licencia-cc">
-          <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
-            <a property="dct:title" rel="cc:attributionURL" href="https://phenomenal-donut-15e8be.netlify.app/">ProShop Ignacio</a> 
-            por <span property="cc:attributionName">Ignacio Mérida Fernández</span> está bajo una licencia 
-            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">
-              CC BY-NC-SA 4.0
-              <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt="CC" />
-              <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt="BY" />
-              <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt="NC" />
-              <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt="SA" />
-            </a>
-          </p>
+    <!-- Footer con la rejilla de Bootstrap (row / col) -->
+    <footer class="pie">
+      <div class="container-xl">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <h2 class="h4">ProShop Ignacio</h2>
+            <p>Material de golf de alto rendimiento y fitting personalizado en el Real Club de Campo de Córdoba.</p>
+            <div class="licencia-cc">
+              <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+                <a property="dct:title" rel="cc:attributionURL" href="https://phenomenal-donut-15e8be.netlify.app/">ProShop Ignacio</a>
+                por <span property="cc:attributionName">Ignacio Mérida Fernández</span> está bajo una licencia
+                <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer">
+                  CC BY-NC-SA 4.0
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt="CC" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt="BY" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt="NC" />
+                  <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt="SA" />
+                </a>
+              </p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h5>Tienda</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html#tienda">Catálogo</a></li>
+              <li><a href="novedades.html">Novedades</a></li>
+              <li><a href="novedad-detalle.html">Bolsa Tour Staff</a></li>
+              <li><a href="pago.html">Carrito y pago</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h5>Mi cuenta</h5>
+            <ul class="list-unstyled">
+              <li><a href="login.html">Iniciar sesión</a></li>
+              <li><a href="registro.html">Crear cuenta</a></li>
+              <li><a href="index.html#contacto">Reservar fitting</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5>Dónde estamos</h5>
+            <p class="mb-1">Real Club de Campo de Córdoba</p>
+            <p class="mb-1">Carretera de Obejo, km 9 · Córdoba</p>
+            <p class="mb-0">info@proshopignacio.es</p>
+          </div>
+        </div>
+        <div class="pie-legal d-flex flex-wrap justify-content-between gap-2 small">
+          <span>© 2026 ProShop Ignacio · Desarrollo de Aplicaciones Web (MEDAC)</span>
+          <span>Fotos de novedades: Wikimedia Commons (CC0 / CC BY-SA)</span>
         </div>
       </div>
     </footer>
+
+    <!-- Modal de Bootstrap: avisa de compras, registros, inicios de sesión... -->
+    <div class="modal fade modal-proshop" id="modalAviso" tabindex="-1" aria-labelledby="modalAvisoTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center">
+          <div class="modal-body">
+            <div class="icono-ok" aria-hidden="true">✓</div>
+            <h2 class="h3" id="modalAvisoTitulo">¡Hecho!</h2>
+            <p class="text-muted mb-0" id="modalAvisoTexto"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Cerrar</button>
+            <a class="btn btn-primary" id="modalAvisoEnlace" href="index.html">Continuar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast de Bootstrap: "añadido al carrito" -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div class="toast toast-proshop" id="toastCarrito" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">Carrito</strong>
+          <small>ahora</small>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+        </div>
+        <div class="toast-body d-flex justify-content-between align-items-center gap-3">
+          <span id="toastTexto">Producto añadido.</span>
+          <a href="pago.html" class="btn btn-secondary btn-sm">Pagar</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>

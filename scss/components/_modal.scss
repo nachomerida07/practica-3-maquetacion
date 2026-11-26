@@ -1,0 +1,48 @@
+// =========================================================
+// MODAL de aviso y TOAST de "añadido al carrito"
+// =========================================================
+
+.modal-proshop {
+    .modal-content {
+        border: none;
+        border-top: 5px solid $dorado;
+        border-radius: $border-radius-lg;
+    }
+
+    .modal-body {
+        padding: 2.5rem 2rem 1.5rem;
+    }
+
+    .icono-ok {
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        background-color: rgba($success, .12);
+        color: $success;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.2rem;
+        margin-bottom: 1rem;
+        animation: aparecerSubiendo .5s ease-out both;
+    }
+
+    .modal-footer {
+        border-top: none;
+        justify-content: center;
+        padding-bottom: 2rem;
+    }
+}
+
+.toast-proshop {
+    border-left: 4px solid $dorado;
+
+    .toast-header {
+        background-color: $verde-club;
+        color: $blanco;
+
+        .btn-close {
+            filter: invert(1);
+        }
+    }
+}

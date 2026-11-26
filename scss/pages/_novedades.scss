@@ -1,0 +1,106 @@
+// =========================================================
+// NOVEDADES: tienda (novedades.html) y detalle (novedad-detalle.html)
+// =========================================================
+
+.cabecera-pagina {
+    padding: 2rem 0 1rem;
+}
+
+// Filtros por categoría (nav-pills)
+.filtros-novedades {
+    .nav-link {
+        color: $verde-club;
+        border: 1px solid $borde;
+        border-radius: 50rem;
+        margin: 0 .4rem .5rem 0;
+        background-color: $blanco;
+        font-weight: 500;
+
+        &.active {
+            background-color: $verde-club;
+            color: $blanco;
+            border-color: $verde-club;
+        }
+    }
+}
+
+.item-novedad {
+    transition: opacity .3s;
+
+    &.oculto {
+        display: none;
+    }
+}
+
+// Banda de ventajas
+.ventajas {
+    .ventaja {
+        border-left: 3px solid $dorado;
+        padding-left: 1rem;
+
+        strong {
+            color: $verde-club;
+            display: block;
+        }
+
+        span {
+            font-size: .9rem;
+            color: $texto-claro;
+        }
+    }
+}
+
+// --- Detalle del nuevo producto ---
+.detalle-novedad {
+    .titulo-producto {
+        font-size: 2.4rem;
+        line-height: 1.1;
+    }
+
+    .precio-grande {
+        font-size: 2rem;
+        font-weight: 700;
+        color: $verde-club;
+    }
+
+    .estrellas {
+        color: $dorado;
+        letter-spacing: 2px;
+    }
+
+    // Selector de color con btn-check
+    .muestra-color {
+        display: inline-block;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        margin-right: .4rem;
+        vertical-align: -2px;
+        border: 1px solid rgba(0, 0, 0, .2);
+    }
+
+    .input-cantidad {
+        max-width: 140px;
+    }
+
+    .nav-tabs .nav-link {
+        color: $texto-claro;
+        font-weight: 500;
+
+        &.active {
+            color: $verde-club;
+            border-top: 3px solid $dorado;
+        }
+    }
+
+    .tab-content {
+        background-color: $blanco;
+        border: 1px solid $borde;
+        border-top: none;
+        padding: 2rem;
+    }
+
+    .progress {
+        height: 8px;
+    }
+}
