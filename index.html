@@ -25,6 +25,7 @@
       </div>
       <nav>
         <a href="#inicio">Inicio</a>
+        <a href="#galeria">Galería</a>
         <a href="#tienda">Catálogo</a>
         <a href="#simulador">Estudio</a>
         <a href="#contacto">Reservas</a>
@@ -48,6 +49,44 @@
             class="img-fondo"
           />
           <div class="caja-acento"></div>
+        </div>
+      </section>
+
+      <!-- ===== Práctica 7: Slider de imágenes con animaciones CSS ===== -->
+      <section id="galeria" class="galeria">
+        <div class="cabecera-seccion">
+          <h2>Galería ProShop</h2>
+          <p>Pasa el ratón por encima para pausar.</p>
+        </div>
+        <div class="slider" aria-label="Galería de imágenes de ProShop">
+          <div class="slider-pista">
+            <figure class="slide">
+              <img src="Imagenes Figma/villares.jpeg" alt="Real Club de Campo de Córdoba" />
+              <figcaption>Real Club de Campo de Córdoba</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="Imagenes Figma/tsi3.jpg" alt="Driver Titleist TSi3" />
+              <figcaption>Driver Titleist TSi3</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="Imagenes Figma/scotty.jpg" alt="Putter Scotty Cameron" />
+              <figcaption>Putter Scotty Cameron Newport 2</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="Imagenes Figma/polo.png" alt="Polo Peter Millar" />
+              <figcaption>Polo Peter Millar Summer Comfort</figcaption>
+            </figure>
+            <figure class="slide slide-contain">
+              <img src="Imagenes Figma/trackman-4.webp" alt="Monitor Trackman 4" />
+              <figcaption>Fitting con Trackman 4</figcaption>
+            </figure>
+            <!-- Copia de la primera imagen para que el bucle no dé un salto -->
+            <figure class="slide" aria-hidden="true">
+              <img src="Imagenes Figma/villares.jpeg" alt="" />
+              <figcaption>Real Club de Campo de Córdoba</figcaption>
+            </figure>
+          </div>
+          <div class="slider-progreso"></div>
         </div>
       </section>
 
@@ -270,7 +309,7 @@
     <footer>
       <div class="footer-contenido">
         <h2>ProShop Ignacio</h2>
-        <p>Práctica 6 Multimedia II</p>
+        <p>Práctica 7 Animaciones</p>
         <div class="licencia-cc">
           <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
             <a property="dct:title" rel="cc:attributionURL" href="https://phenomenal-donut-15e8be.netlify.app/">ProShop Ignacio</a> 

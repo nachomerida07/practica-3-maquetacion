@@ -752,3 +752,187 @@ audio {
         gap: 0.5rem;
     }
 }
+
+/* =========================================================
+   PRÁCTICA 7 - ANIMACIONES CSS
+   ========================================================= */
+
+/* ---------- 1. Slider de imágenes (solo CSS) ---------- */
+.galeria {
+    padding: 4rem 0;
+    border-bottom: 1px solid var(--borde);
+}
+
+.slider {
+    position: relative;
+    overflow: hidden;              /* oculta las fotos que no se ven */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    background-color: var(--verde-club);
+}
+
+.slider-pista {
+    display: flex;                 /* fotos en fila, una detrás de otra */
+    width: 100%;
+    animation: deslizar 20s ease-in-out infinite;
+}
+
+.slide {
+    flex: 0 0 100%;                /* cada foto ocupa todo el ancho */
+    position: relative;
+    margin: 0;
+    height: 460px;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.slide-contain img {
+    object-fit: contain;
+    background-color: var(--blanco);
+    padding: 2rem;
+}
+
+.slide figcaption {
+    position: absolute;
+    left: 2rem;
+    bottom: 2rem;
+    background-color: rgba(20, 54, 40, 0.85);
+    color: var(--blanco);
+    padding: 0.6rem 1.2rem;
+    border-left: 4px solid var(--dorado);
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* 5 fotos + 1 copia = 6 posiciones. Cada foto: 16% quieta + 4% moviéndose */
+@keyframes deslizar {
+    0%, 16%   { transform: translateX(0); }
+    20%, 36%  { transform: translateX(-100%); }
+    40%, 56%  { transform: translateX(-200%); }
+    60%, 76%  { transform: translateX(-300%); }
+    80%, 96%  { transform: translateX(-400%); }
+    100%      { transform: translateX(-500%); }  /* copia de la 1ª */
+}
+
+/* Barra dorada que marca el tiempo de cada foto (20s / 5 = 4s) */
+.slider-progreso {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    width: 100%;
+    background-color: var(--dorado);
+    transform-origin: left;
+    animation: progreso 4s linear infinite;
+}
+
+@keyframes progreso {
+    from { transform: scaleX(0); }
+    to   { transform: scaleX(1); }
+}
+
+/* Pausa al pasar el ratón */
+.slider:hover .slider-pista,
+.slider:hover .slider-progreso {
+    animation-play-state: paused;
+}
+
+/* ---------- 2. Otras animaciones de la página ---------- */
+
+/* 2.1 Entrada del hero: el texto sube y aparece */
+@keyframes aparecerSubiendo {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-texto h2 { animation: aparecerSubiendo 0.8s ease-out both; }
+.hero-texto p  { animation: aparecerSubiendo 0.8s ease-out 0.2s both; }
+.hero-texto .btn-principal { animation: aparecerSubiendo 0.8s ease-out 0.4s both; }
+
+/* 2.2 Foto del hero: entra desde la derecha */
+@keyframes entrarDerecha {
+    from { opacity: 0; transform: translateX(60px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+.img-fondo { animation: entrarDerecha 1s ease-out 0.3s both; }
+
+/* 2.3 Marco dorado del hero: flota suavemente */
+@keyframes flotar {
+    0%, 100% { transform: translate(0, 0); }
+    50%      { transform: translate(-8px, 8px); }
+}
+
+.caja-acento { animation: flotar 6s ease-in-out infinite; }
+
+/* 2.4 Tarjetas de producto: suben y la foto hace zoom */
+.producto {
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(20, 54, 40, 0.15);
+}
+
+.img-producto { transition: transform 0.5s ease; }
+.producto:hover .img-producto { transform: scale(1.06); }
+
+/* 2.5 Etiqueta "Top Ventas": late para llamar la atención */
+@keyframes latido {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.1); }
+}
+
+.etiqueta:not(.oscura) { animation: latido 1.8s ease-in-out infinite; }
+
+/* 2.6 Botón principal: destello de luz al pasar el ratón */
+.btn-principal {
+    position: relative;
+    overflow: hidden;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-principal::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+    transform: skewX(-20deg);
+}
+
+.btn-principal:hover::after { animation: destello 0.7s ease; }
+.btn-principal:active { transform: scale(0.97); }
+
+@keyframes destello {
+    to { left: 125%; }
+}
+
+/* 2.7 "Ver más →": la flecha se mueve */
+.enlace-simple { display: inline-block; transition: transform 0.3s; }
+.enlace-simple:hover { transform: translateX(6px); }
+
+/* ---------- Adaptación a móvil ---------- */
+@media (max-width: 768px) {
+    .slide { height: 280px; }
+    .slide figcaption { left: 1rem; bottom: 1rem; font-size: 0.85rem; }
+}
+
+/* ---------- Accesibilidad: menos movimiento ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+    .slider-pista { overflow-x: auto; scroll-snap-type: x mandatory; }
+    .slide { scroll-snap-align: start; }
+}
